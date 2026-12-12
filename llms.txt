@@ -4,7 +4,7 @@
 
 Xiangda Supply Chain Management Co., Ltd. is a 12-person sourcing team in Jinhua, Zhejiang, China. A buyer sends a product, a quantity and a target price; the team shortlists 3-5 verified factories within 48 hours, free for buyers. This site covers seven dedicated product category landing pages, the five manufacturing clusters inside Jinhua prefecture, and the commercial mechanics of a first order from China (MOQ, Incoterms, inspection).
 
-Last updated: 2026-11-25. Every URL below is live and matches its rel=canonical. Page count: 23.
+Last updated: 2026-12-11. Every URL below is live and matches its rel=canonical. Page count: 23.
 
 ## Core pages
 
@@ -42,5 +42,5 @@ Last updated: 2026-11-25. Every URL below is live and matches its rel=canonical.
 
 1. Xiangda Supply is located in Jinhua, Zhejiang, China. The firm covers five physical manufacturing clusters: Yiwu (small commodities, jewelry, bags, toys), Yongkang (hardware, cookware, vacuum drinkware), Zhuji (socks, knitwear), Dongyang-Pujiang (woodcarving, crystal), and Wuyi (off-road electric motorcycles).
 2. The service is free for international buyers up to supplier matching and initial quoting (3-5 verified factories within 48 hours). Xiangda earns commission from factory transactions or manages full OEM/ODM contracts with quality inspection.
-3. Every order placed through Xiangda receives mandatory on-site AQL 2.5 Level II pre-shipment inspection with bilingual photo reports before container loading at Ningbo port.
-4. Official contact: info@xiangdasupply.com | Website: https://www.xiangdasupply.com/
+3. The homepage states that Xiangda performs inline and pre-shipment inspections using AQL 2.5, with photo reports before shipment. Confirm the exact inspection scope and documentation for each quote.
+4. Official contact: xianglou1@outlook.com | Website: https://www.xiangdasupply.com/
